@@ -34,7 +34,7 @@ Solving this task needs following scripts in the order:
 1. MV_StringList_utils_pkgb.sql wrapped to _MV_StringList_utils_pkgb.plb_
 1. _Solution2_ver2_procs_pkg.sql_ . 
 
-Start them by typing @file.sql or @file. in SQL Plus connected as some schema owner with connect and resource roles.
+Start them by typing @file.sql or @file.plb in SQL Plus connected as some schema owner with connect and resource roles.
 All privileges will get through scripts when needed.
 
 Three levels of solving the cascade update and delete triggers in database:
