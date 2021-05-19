@@ -47,5 +47,6 @@ Three levels of solving the cascade update and delete triggers in database:
 Important conclusion about usage of non-declarative cascade update and/or cascade delete triggers 
 is in **_Solution2_Important_Conclusion.txt_** .
 
-
+## LICENCE: 
+The licensing rules from the 'license.txt' or '..\license.txt' file apply to this file, solution and its parts.
 
