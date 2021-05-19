@@ -4,7 +4,7 @@ Demo solution for cascade delete and update triggers for semi-automatic and ddl 
 		   separated list of columns in constraint.
 <br> <br>
 This demo gives complete evolution path and final solution for solving task 2 to create APIs and DDL triggers in Oracle 
-for non-declarative cascade update and cascade delete options implemented by DML triggers.
+for non-declarative cascade update and cascade delete constraints implemented by DML triggers.
 
 ## "Task 2" description
 Create DDL trigger, which implements automatic cascade update of dependent 
