@@ -1,8 +1,8 @@
-# Introduction
+## Introduction
 This demo gives complete evolution path and final solution for solving task 2 to create APIs and DDL triggers in Oracle 
 for non-declarative cascade update and cascade delete options implemented by DML triggers.
 
-## Task 2 description
+## "Task 2" description
 Create DDL trigger, which implements automatic cascade update of dependent 
 tables in a schema.
 
@@ -16,9 +16,14 @@ FK values update shall work if several PK values are updated in single UPDATE st
 In short, create a DDL Trigger that will create DML triggers. Use dynamic SQL and DB Jobs 
 to avoid recursive loop in DDL trigger, when creating DML triggers.
 
+## Solution 
 
+Evolution of the solution is through three versions: manual, semi-automatic and automatic.
+The third solution is complete solution requested by task 2. specification.
 
-APIs for demo2 solving needs following scripts in the order:
+## APIs for task 2 demo solution
+ 
+Solving this task needs following scripts in the order:
 1. _demo_message.sql_
 1. _MV_StringList_Type.sql_
 1. _MV_StringList_utils_pkg.sql_
@@ -33,10 +38,10 @@ Three levels of solving the cascade update and delete triggers in database:
 1. Semi-automatic by calling APIs which do complete task, what is demonstrated in _Solution2_ver2_semiautomatic_by_procs.sql_
 1. Automatic by schema based DDL triggers, what is demonstrated in **_Solution2_ver3_automatic_by_ddl_triggers.sql_** .
 
+Conclusion 
 
-
-
-Conclusion is in: Solution2_Important_Conclusion.txt
+Important conclusion about usage of non-declarative cascade update and/or cascade delete triggers 
+is in _Solution2_Important_Conclusion.txt_ .
 
 
 
