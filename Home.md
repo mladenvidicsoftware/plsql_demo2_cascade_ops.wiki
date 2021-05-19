@@ -11,8 +11,8 @@ Start them by typing @file.sql or @file. in SQL Plus connected as some schema ow
 All privileges will get through scripts when needed.
 
 Three levels of solving the cascade update and delete triggers in database:
-1. Manually by DDL commands, what is demonstrated in _Solution2_ver1_manually.sql_ ,
-1. Semi-automatic by calling APIs which do complete task, what is demonstrated in _Solution2_ver2_semiautomatic_by_procs.sql_ ,
+1. Manually by DDL commands, what is demonstrated in _Solution2_ver1_manually.sql_
+1. Semi-automatic by calling APIs which do complete task, what is demonstrated in _Solution2_ver2_semiautomatic_by_procs.sql_
 1. Automatic by schema based DDL triggers, what is demonstrated in _Solution2_ver3_automatic_by_ddl_triggers.sql_ .
 
 
