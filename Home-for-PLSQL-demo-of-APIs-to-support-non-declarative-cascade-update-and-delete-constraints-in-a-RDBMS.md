@@ -6,7 +6,7 @@ Demo solution for cascade delete and update triggers for semi-automatic and ddl 
 This demo gives complete evolution path and final solution for solving task 2 to create APIs and DDL triggers in Oracle 
 for non-declarative cascade update and cascade delete constraints implemented by DML triggers.
 
-## "Task 2" description
+## Task description
 Create DDL trigger, which implements automatic cascade update of dependent 
 tables in a schema.
 
@@ -42,10 +42,10 @@ Three levels of solving the cascade update and delete triggers in database:
 1. Semi-automatic by calling APIs which do complete task, what is demonstrated in _Solution2_ver2_semiautomatic_by_procs.sql_
 1. Automatic by schema based DDL triggers, what is demonstrated in **_Solution2_ver3_automatic_by_ddl_triggers.sql_** .
 
-Conclusion 
+## Conclusion 
 
 Important conclusion about usage of non-declarative cascade update and/or cascade delete triggers 
-is in _Solution2_Important_Conclusion.txt_ .
+is in **_Solution2_Important_Conclusion.txt_** .
 
 
 
