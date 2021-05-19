@@ -56,24 +56,24 @@ This solution 2 supports creating and dropping triggers for cascade delete or/an
 	<br><br>
 	In a brief description,  <br><br>
 		
-	> If an user creates referential constraint in some schema then in version 2 user can manually, or in version 3 DDL trigger automatically	on that schema will, create delete cascade or/and update cascade triggers. There are flags to choose witch type of triggers will be created.
+	If an user creates referential constraint in some schema then in version 2 user can manually, or in version 3 DDL trigger automatically	on that schema will, create delete cascade or/and update cascade triggers. There are flags to choose witch type of triggers will be created.
 	<br>
-        > If an user drops referential constraint in some schema then DDL trigger automatically or user manually
+        If an user drops referential constraint in some schema then DDL trigger automatically or user manually
 		on that schema will drop existing delete cascade and update cascade triggers.
 <br><br>
 	Of course, API procedures in related package can do create or drop triggers manually by sending the lists of columns in 
-	comma separated string list of the basic table and dependant table.
-
-	**ATTENTION for suing UPDATE CASCADE mechanism!**
-	 
+	comma separated string list of the basic table and dependent table.
+<br><br>
+	_ATTENTION for suing UPDATE CASCADE mechanism!_
+<br><br>	 
 	Don't easily use these triggers without attention of RDBMS vendor's solution for options
 	ON DELETE CASCADE  and ON UPDATE CASCADE in SQL DDL language. Referential constraints by
 	default support ON DELETE RESTRICT and ON UPDATE RESTRICT
-	in SQL command <br>
+	in SQL command <br><br>
 
 	alter table <schema1>.<details_table_name> add constraint <fk_constraint_name> foreign key (<column_comm_string_list2>)
-	references <schema2>.<parent_table_name> (<column_comm_string_list2>) [[ON DELETE RESTRICT|CASCADE|SET NULL]|[ON UPDATE RESTRICT]];<br><br>
-
+	references <schema2>.<parent_table_name> (<column_comm_string_list2>) [[ON DELETE RESTRICT|CASCADE|SET NULL]|[ON UPDATE RESTRICT]];
+<br><br>
 	It is not without intention that some RDBMES vendors has not included ON UPDATE CASCADE. 
 	Option ON UPDATE CASCADE is very danger even I have proved bz previous triggers that is possible to implement this functionality.
 <br><br>
