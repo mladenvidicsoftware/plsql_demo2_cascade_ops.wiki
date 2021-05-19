@@ -31,7 +31,7 @@ Solving this task needs following scripts in the order:
 1. _demo_message.sql_
 1. _MV_StringList_Type.sql_
 1. _MV_StringList_utils_pkg.sql_
-1. MV_StringList_utils_pkg.sql wrapped to 
+1. MV_StringList_utils_pkgb.sql wrapped to 
 1. _Solution2_ver2_procs_pkg.sql_ . 
 
 Start them by typing @file.sql or @file. in SQL Plus connected as some schema owner with connect and resource roles.
