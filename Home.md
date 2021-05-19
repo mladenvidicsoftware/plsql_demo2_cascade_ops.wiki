@@ -63,16 +63,15 @@ This solution 2 supports creating and dropping triggers for cascade delete or/an
 	Of course, API procedures in related package can do create or drop triggers manually by sending the lists of columns in 
 	comma separated string list of the basic table and dependent table.
 <br><br>
-	_ATTENTION for suing UPDATE CASCADE mechanism!_
+	_ATTENTION for using UPDATE CASCADE mechanism!_
 <br><br>	 
 	Don't easily use these triggers without attention of RDBMS vendor's solution for options
 	ON DELETE CASCADE  and ON UPDATE CASCADE in SQL DDL language. Referential constraints by
-	default support ON DELETE RESTRICT and ON UPDATE RESTRICT
-	in SQL command <br><br>
+	default support ON DELETE RESTRICT and ON UPDATE RESTRICT in SQL command <br>
 
 	alter table <schema1>.<details_table_name> add constraint <fk_constraint_name> foreign key (<column_comm_string_list2>)
 	references <schema2>.<parent_table_name> (<column_comm_string_list2>) [[ON DELETE RESTRICT|CASCADE|SET NULL]|[ON UPDATE RESTRICT]];
-<br><br>
+<br>
 	It is not without intention that some RDBMES vendors has not included ON UPDATE CASCADE. 
 	Option ON UPDATE CASCADE is very danger even I have proved bz previous triggers that is possible to implement this functionality.
 <br><br>
