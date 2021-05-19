@@ -50,5 +50,5 @@ is in **_Solution2_Important_Conclusion.txt_** .
 
 ## LICENCE: 
 The licensing rules from the 'license.txt' or '..\license.txt' file apply to this file, solution and its parts.
-<br>
+<br> <br>
 MV
