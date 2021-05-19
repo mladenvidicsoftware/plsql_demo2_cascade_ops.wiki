@@ -54,12 +54,10 @@ This solution 2 supports creating and dropping triggers for cascade delete or/an
 	But in version 3 of the solution 2 are developed 2 pathways to implement DDL triggers over schema that call those APIS automatically of TABLE 
 	object after CREATE or ALTER DDL commands.
 	<br><br>
-	In a brief description,  <br>		
-	If an user creates referential constraint in some schema then in version 2 user can manually, or in version 3 DDL trigger automatically	on that schema will, create delete cascade or/and update cascade triggers. There are flags to choose witch type of triggers will be created.
-	<br>
-        If an user drops referential constraint in some schema then DDL trigger automatically or user manually
+	In a brief description,  		
+	* If an user creates referential constraint in some schema then in version 2 user can manually, or in version 3 DDL trigger automatically	on that schema will, create delete cascade or/and update cascade triggers. There are flags to choose witch type of triggers will be created.	
+        * If an user drops referential constraint in some schema then DDL trigger automatically or user manually
 		on that schema will drop existing delete cascade and update cascade triggers.
-<br>
 	Of course, API procedures in related package can do create or drop triggers manually by sending the lists of columns in 
 	comma separated string list of the basic table and dependent table.
 <br><br>
